@@ -8,3 +8,5 @@ Learning:
 - CSS
 - JavaScript
 - Git
+
+I started learning web development on my iMac.
