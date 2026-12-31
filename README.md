@@ -10,3 +10,4 @@ Learning:
 - Git
 
 I started learning web development on my iMac.
+用水果價格與規格練習 git 版本控制和 github 上傳
